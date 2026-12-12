@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C5364&center=true&vCenter=true&width=650&lines=Java+and+Object-Oriented+Programming;Backend+Development+in+Progress;Systems+and+Server+Administration;Philippines" alt="Typing animation" />
 </p>
 
-**ICT Student · Software and Backend Developer in Progress · Philippines · IT Specialist**
+**ICT Student · Software and AI Engineer in Progress · Philippines · IT Specialist**
 
 I enjoy both sides of IT: keeping systems and networks running, and building software that solves real problems. I learn best by building projects and troubleshooting things until they work.
 
