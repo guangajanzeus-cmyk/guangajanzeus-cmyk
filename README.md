@@ -73,7 +73,7 @@ I learn best by building projects, experimenting with technologies, and troubles
 
 <p>
   <img src="https://img.shields.io/badge/TESDA-CSS_NC_II-1E88E5?style=for-the-badge" alt="CSS NC II" />
-  <img src="https://img.shields.io/badge/TESDA-COC_3-43A047?style=for-the-badge" alt="TESDA COC 1 - COC 3" />
+  <img src="https://img.shields.io/badge/TESDA-COC_3-43A047?style=for-the-badge" alt="TESDA COC 1 to COC 3" />
 </p>
 
 ---
