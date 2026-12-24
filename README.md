@@ -1,41 +1,68 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Jan%20Zeus&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ICT%20Student%20%7C%20Software%20and%20AI%20Engineer%20in%20Progress&descAlignY=58&descSize=16" width="100%" />
+ <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Jan%20Zeus&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ICT%20Student%20%7C%20Aspiring%20Software%20and%20AI%20Engineer&descAlignY=58&descSize=16" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C5364&center=true&vCenter=true&width=650&lines=Java+and+Object-Oriented+Programming;Backend+Development+in+Progress;Systems+and+Server+Administration;Philippines" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C5364&center=true&vCenter=true&width=650&lines=Java+and+Object-Oriented+Programming;Backend+and+Database+Development;Exploring+Full-Stack+Development;Learning+AI+and+Software+Engineering;IT+Infrastructure+and+Networking" alt="Typing animation" />
 </p>
 
-**ICT Student · Software and AI Engineer in Progress · Philippines · IT Specialist**
+<h3 align="center">ICT Student · Aspiring Software Engineer · Aspiring AI Engineer</h3>
 
-I enjoy both sides of IT: keeping systems and networks running, and building software that solves real problems. I learn best by building projects and troubleshooting things until they work.
+<p align="center">
+  Philippines 🇵🇭
+</p>
+
+I enjoy both sides of IT: maintaining systems and networks, and developing software that solves real-world problems.
+
+I'm currently exploring software engineering, AI engineering, and full-stack development. What started as an interest in programming gradually introduced me to databases, backend development, frontend technologies, and system administration.
+
+I learn best by building projects, experimenting with technologies, and troubleshooting things until they work.
 
 ---
 
 ## Projects
 
-| Project | Description | Tech |
+| Project | Description | Technologies |
 |:---|:---|:---|
-| **Point of Sale System** | Terminal-based POS with a product catalog, shopping cart, checkout, inventory updates and receipt generation. Uses file handling and CRUD operations. | Java, OOP |
-| **Calculator** | Calculator built to practise control flow, input handling and readable code structure. | Java |
-| **Bank Account Simulator** | Terminal-based banking simulation built to practise OOP and program logic. | Java, OOP |
+| **[Retail POS Management System](https://github.com/guangajanzeus-cmyk/retail-pos-management-system)** | A retail point-of-sale system focused on product management, sales transactions, inventory management, and database integration. | Java, Java Swing, MySQL, Maven |
+| **Calculator** | A simple calculator developed to practice programming fundamentals, control flow, and input handling. | Java |
 
-[See all my repositories](https://github.com/guangajanzeus-cmyk?tab=repositories)
+<p>
+  <a href="https://github.com/guangajanzeus-cmyk?tab=repositories">See all my repositories →</a>
+</p>
 
 ---
 
-## Tech Stack
+## Tech Stack & Tools
 
-**Development and Tools**
+**Programming Languages & Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,html,css,mysql,git,github,idea,vscode&theme=dark" alt="Development and tools" />
+  <img src="https://skillicons.dev/icons?i=java,html,css,mysql&theme=dark" alt="Programming technologies" />
 </p>
 
-**Server and Infrastructure**
+**Databases & Backend**
 
 <p>
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+</p>
+
+**Development Tools & IDEs**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,maven&theme=dark" alt="Development tools" />
+</p>
+
+**Operating Systems**
+
+<p>
+  <img src="https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white" alt="Linux Mint" />
   <img src="https://img.shields.io/badge/Windows_Server_2019-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server 2019" />
+</p>
+
+**Server Administration & Infrastructure**
+
+<p>
   <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Active Directory" />
   <img src="https://img.shields.io/badge/DNS-4CAF50?style=for-the-badge&logo=cloudflare&logoColor=white" alt="DNS" />
   <img src="https://img.shields.io/badge/DHCP-FF9800?style=for-the-badge&logo=cisco&logoColor=white" alt="DHCP" />
@@ -48,32 +75,40 @@ I enjoy both sides of IT: keeping systems and networks running, and building sof
 
 <p>
   <img src="https://img.shields.io/badge/TESDA-CSS_NC_II-1E88E5?style=for-the-badge" alt="CSS NC II" />
-  <img src="https://img.shields.io/badge/TESDA-COC_3-43A047?style=for-the-badge" alt="COC 1 - COC 3" />
+  <img src="https://img.shields.io/badge/TESDA-COC_3-43A047?style=for-the-badge" alt="TESDA COC 3" />
 </p>
 
 ---
 
 ## Currently Learning
 
-- Data structures and algorithms
-- Connecting Java to MySQL with JDBC
-- GUI development with Java Swing
-- Networking, system administration and cybersecurity
+I'm continuously expanding my knowledge and exploring different areas of software and technology.
+
+- **Database Development** — MySQL, database design, relationships, and SQL queries.
+- **Data Structures & Algorithms** — Problem-solving, algorithmic thinking, and programming fundamentals.
+- **REST API Development** — Understanding API architecture, HTTP methods, requests, and responses.
+- **Software Engineering** — Object-oriented programming, software architecture, clean code, and development practices.
+- **AI Engineering** — Exploring artificial intelligence, machine learning, and integrating AI into software applications.
+- **Full-Stack Development** — Learning how frontend, backend, databases, and APIs work together.
 
 ---
 
-## GitHub Activity
+## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=guangajanzeus-cmyk&theme=react-dark&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=guangajanzeus-cmyk&show_icons=true&theme=react&hide_border=true&count_private=true" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guangajanzeus-cmyk&layout=compact&theme=react&hide_border=true" alt="Most used languages" />
 </p>
 
 ---
 
-## Connect
+## Connect With Me
 
-[GitHub](https://github.com/guangajanzeus-cmyk)
+<p>
+  <a href="https://github.com/guangajanzeus-cmyk">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=120&section=footer" width="100%" />
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2
